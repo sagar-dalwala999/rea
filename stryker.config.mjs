@@ -1,7 +1,5 @@
 import { mutationRanges } from "./scripts/lib/reverse-tools-mutation-targets.mjs";
-import { createRequire } from 'module';
 
-const require = createRequire(import.meta.url);
 
 const config = {
   $schema: "./node_modules/@stryker-mutator/core/schema/stryker-schema.json",
